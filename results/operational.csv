@@ -1,0 +1,53 @@
+config,description,instance,instance_folder,status,ET,LB,gap,Lmax,time,sources
+O01,Reference,H04-L1-01,reference,OPTIMAL,1300,1300,0.00,66.25,24.39,N RB003 RA001 N
+O02,Sequential sourcing,H04-L1-01,reference,OPTIMAL,1319,1319,0.00,66.25,17.89,N N RA001 RB003
+O03,Expanded qualifications,H04-L1-01,expanded_qualifications,OPTIMAL,1266,1266,0.00,63.13,19.55,N N RA001 RB003
+O04,"Sequential, expanded qualifications",H04-L1-01,expanded_qualifications,OPTIMAL,1266,1266,0.00,63.13,9.39,N N RA001 RB003
+O05,Returns in worse condition,H04-L1-01,worse_condition,OPTIMAL,1300,1300,0.00,69.38,24.19,N RB002 N RB003
+O06,"Worse condition, expanded qualifications",H04-L1-01,worse_condition_expanded,OPTIMAL,1299,1299,0.00,68.13,21.34,N RB002 N RB003
+O07,Reallocated working hours,H04-L1-01,reallocated_hours,OPTIMAL,1300,1300,0.00,60.23,32.50,N RB003 RA001 N
+O08,One vehicle,H04-L1-01,one_vehicle,INFEASIBLE,,,,,10.55,
+O09,Halved travel times,H04-L1-01,halved_travel,OPTIMAL,1159,1159,0.00,66.25,27.70,RA001 N N RB003
+O10,No recovery target,H04-L1-01,reference,OPTIMAL,1120,1120,0.00,52.94,4.88,N N N N
+O11,Full recovery,H04-L1-01,reference,INFEASIBLE,,,,,1.72,
+O12,Workload ceiling 0.6,H04-L1-01,reference,INFEASIBLE,,,,,1.86,
+O13,Workload ceiling 1.0,H04-L1-01,reference,OPTIMAL,1300,1300,0.00,66.25,26.14,N RB003 RA001 N
+O01,Reference,H04-L4-01,reference,OPTIMAL,1610,1610,0.00,77.50,120.25,N RB002 RA001 N
+O02,Sequential sourcing,H04-L4-01,reference,OPTIMAL,1640,1640,0.00,66.25,49.05,N N RA001 RB003
+O03,Expanded qualifications,H04-L4-01,expanded_qualifications,OPTIMAL,1602,1602,0.00,68.75,82.78,N RB002 RA003 N
+O04,"Sequential, expanded qualifications",H04-L4-01,expanded_qualifications,OPTIMAL,1640,1640,0.00,50.63,40.67,N N RA001 RB003
+O05,Returns in worse condition,H04-L4-01,worse_condition,OPTIMAL,1630,1630,0.00,68.75,70.45,N RB003 N RB002
+O06,"Worse condition, expanded qualifications",H04-L4-01,worse_condition_expanded,OPTIMAL,1630,1630,0.00,50.63,109.11,N RB003 N RB002
+O07,Reallocated working hours,H04-L4-01,reallocated_hours,OPTIMAL,1610,1610,0.00,70.45,86.39,N RB002 RA001 N
+O08,One vehicle,H04-L4-01,one_vehicle,INFEASIBLE,,,,,2.00,
+O09,Halved travel times,H04-L4-01,halved_travel,OPTIMAL,1197,1197,0.00,66.06,43.09,RA001 N N RB003
+O10,No recovery target,H04-L4-01,reference,OPTIMAL,1410,1410,0.00,50.00,3.53,N N N N
+O11,Full recovery,H04-L4-01,reference,INFEASIBLE,,,,,1.53,
+O12,Workload ceiling 0.6,H04-L4-01,reference,INFEASIBLE,,,,,1.58,
+O13,Workload ceiling 1.0,H04-L4-01,reference,OPTIMAL,1610,1610,0.00,77.50,89.66,N RB002 RA001 N
+O01,Reference,H08-L1-01,reference,TIME_LIMIT,2620,2483,5.23,75.94,3598.13,RA001 RB002 RA005 N RA002 N N N
+O02,Sequential sourcing,H08-L1-01,reference,TIME_LIMIT,2552,2483,2.70,74.06,3598.03,N N N N RA002 RB001 RA005 RB002
+O03,Expanded qualifications,H08-L1-01,expanded_qualifications,TIME_LIMIT,2485,1972,20.64,71.88,3598.11,RA006 N RA002 RB001 RA004 N RA001 N
+O04,"Sequential, expanded qualifications",H08-L1-01,expanded_qualifications,TIME_LIMIT,2243,1972,12.08,64.38,3598.02,N N N N RA001 RB001 RA002 RB002
+O05,Returns in worse condition,H08-L1-01,worse_condition,TIME_LIMIT,2638,2483,5.88,76.50,3598.11,RA004 RB006 N N N RB002 RA002 N
+O06,"Worse condition, expanded qualifications",H08-L1-01,worse_condition_expanded,TIME_LIMIT,2470,1972,20.16,69.50,3598.17,RA006 N N RB002 N RB004 RA003 N
+O07,Reallocated working hours,H08-L1-01,reallocated_hours,TIME_LIMIT,2770,2483,10.36,73.58,3598.11,RA002 RB002 RA005 N N RB001 RA004 N
+O08,One vehicle,H08-L1-01,one_vehicle,INFEASIBLE,,,,,335.67,
+O09,Halved travel times,H08-L1-01,halved_travel,TIME_LIMIT,2590,2423,6.45,78.13,3598.11,N RB004 N N RA006 RB002 RA002 N
+O10,No recovery target,H08-L1-01,reference,TIME_LIMIT,2091,1972,5.69,59.69,3598.08,N N N N N N N N
+O11,Full recovery,H08-L1-01,reference,INFEASIBLE,,,,,2.66,
+O12,Workload ceiling 0.6,H08-L1-01,reference,INFEASIBLE,,,,,2.58,
+O13,Workload ceiling 1.0,H08-L1-01,reference,TIME_LIMIT,2770,2483,10.36,80.94,3598.11,RA004 RB001 RA005 N RA002 RB002 N N
+O01,Reference,H08-L4-01,reference,TIME_LIMIT,2910,2640,9.28,77.81,3598.09,N N RA002 RB002 RA006 N N RB001
+O02,Sequential sourcing,H08-L4-01,reference,TIME_LIMIT,2990,2670,10.70,78.13,3598.03,N N N N RA002 RB001 RA005 RB002
+O03,Expanded qualifications,H08-L4-01,expanded_qualifications,TIME_LIMIT,2866,2640,7.89,77.19,3598.08,RA002 N N N RA004 RB001 RA001 N
+O04,"Sequential, expanded qualifications",H08-L4-01,expanded_qualifications,TIME_LIMIT,2880,2640,8.33,67.19,3598.03,N N N N RA001 RB001 RA002 RB002
+O05,Returns in worse condition,H08-L4-01,worse_condition,TIME_LIMIT,3100,2670,13.87,80.00,3598.13,N N N RB005 RA005 RB002 N RB001
+O06,"Worse condition, expanded qualifications",H08-L4-01,worse_condition_expanded,TIME_LIMIT,,2670,,,3598.11,
+O07,Reallocated working hours,H08-L4-01,reallocated_hours,TIME_LIMIT,2940,2640,10.20,72.44,3598.08,RA001 N RA002 N RA004 N N RB001
+O08,One vehicle,H08-L4-01,one_vehicle,INFEASIBLE,,,,,24.25,
+O09,Halved travel times,H08-L4-01,halved_travel,TIME_LIMIT,2520,2453,2.66,74.38,3598.13,RA002 RB002 RA003 N RA005 N N N
+O10,No recovery target,H08-L4-01,reference,TIME_LIMIT,2480,2400,3.23,58.44,3598.06,N N N N N N N N
+O11,Full recovery,H08-L4-01,reference,INFEASIBLE,,,,,2.97,
+O12,Workload ceiling 0.6,H08-L4-01,reference,INFEASIBLE,,,,,2.77,
+O13,Workload ceiling 1.0,H08-L4-01,reference,TIME_LIMIT,3120,2640,15.38,83.94,3598.08,RA005 N RA006 RB005 RA001 N N N

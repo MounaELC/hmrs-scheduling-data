@@ -1,0 +1,419 @@
+file,instance,setting,N,layout,dataset,returns,vehicles,new_component_release,used_in
+reference/H04-L1-01.json,H04-L1-01,reference,4,1,1,6,2,0,method comparison; Pareto fronts; operating configurations
+reference/H04-L2-01.json,H04-L2-01,reference,4,2,1,6,2,0,method comparison; Pareto fronts
+reference/H04-L3-01.json,H04-L3-01,reference,4,3,1,6,2,0,method comparison; Pareto fronts
+reference/H04-L4-01.json,H04-L4-01,reference,4,4,1,6,2,0,method comparison; Pareto fronts; operating configurations
+reference/H04-L1-02.json,H04-L1-02,reference,4,1,2,6,2,0,method comparison; Pareto fronts
+reference/H04-L2-02.json,H04-L2-02,reference,4,2,2,6,2,0,method comparison; Pareto fronts
+reference/H04-L3-02.json,H04-L3-02,reference,4,3,2,6,2,0,method comparison; Pareto fronts
+reference/H04-L4-02.json,H04-L4-02,reference,4,4,2,6,2,0,method comparison; Pareto fronts
+reference/H04-L1-03.json,H04-L1-03,reference,4,1,3,6,2,0,method comparison; Pareto fronts
+reference/H04-L2-03.json,H04-L2-03,reference,4,2,3,6,2,0,method comparison; Pareto fronts
+reference/H04-L3-03.json,H04-L3-03,reference,4,3,3,6,2,0,method comparison; Pareto fronts
+reference/H04-L4-03.json,H04-L4-03,reference,4,4,3,6,2,0,method comparison; Pareto fronts
+reference/H04-L1-04.json,H04-L1-04,reference,4,1,4,6,2,0,method comparison; Pareto fronts
+reference/H04-L2-04.json,H04-L2-04,reference,4,2,4,6,2,0,method comparison; Pareto fronts
+reference/H04-L3-04.json,H04-L3-04,reference,4,3,4,6,2,0,method comparison; Pareto fronts
+reference/H04-L4-04.json,H04-L4-04,reference,4,4,4,6,2,0,method comparison; Pareto fronts
+reference/H04-L1-05.json,H04-L1-05,reference,4,1,5,6,2,0,method comparison; Pareto fronts
+reference/H04-L2-05.json,H04-L2-05,reference,4,2,5,6,2,0,method comparison; Pareto fronts
+reference/H04-L3-05.json,H04-L3-05,reference,4,3,5,6,2,0,method comparison; Pareto fronts
+reference/H04-L4-05.json,H04-L4-05,reference,4,4,5,6,2,0,method comparison; Pareto fronts
+reference/H04-L1-06.json,H04-L1-06,reference,4,1,6,6,2,0,method comparison; Pareto fronts
+reference/H04-L2-06.json,H04-L2-06,reference,4,2,6,6,2,0,method comparison; Pareto fronts
+reference/H04-L3-06.json,H04-L3-06,reference,4,3,6,6,2,0,method comparison; Pareto fronts
+reference/H04-L4-06.json,H04-L4-06,reference,4,4,6,6,2,0,method comparison; Pareto fronts
+reference/H04-L1-07.json,H04-L1-07,reference,4,1,7,6,2,0,method comparison; Pareto fronts
+reference/H04-L2-07.json,H04-L2-07,reference,4,2,7,6,2,0,method comparison; Pareto fronts
+reference/H04-L3-07.json,H04-L3-07,reference,4,3,7,6,2,0,method comparison; Pareto fronts
+reference/H04-L4-07.json,H04-L4-07,reference,4,4,7,6,2,0,method comparison; Pareto fronts
+reference/H04-L1-08.json,H04-L1-08,reference,4,1,8,6,2,0,method comparison; Pareto fronts
+reference/H04-L2-08.json,H04-L2-08,reference,4,2,8,6,2,0,method comparison; Pareto fronts
+reference/H04-L3-08.json,H04-L3-08,reference,4,3,8,6,2,0,method comparison; Pareto fronts
+reference/H04-L4-08.json,H04-L4-08,reference,4,4,8,6,2,0,method comparison; Pareto fronts
+reference/H04-L1-09.json,H04-L1-09,reference,4,1,9,6,2,0,method comparison; Pareto fronts
+reference/H04-L2-09.json,H04-L2-09,reference,4,2,9,6,2,0,method comparison; Pareto fronts
+reference/H04-L3-09.json,H04-L3-09,reference,4,3,9,6,2,0,method comparison; Pareto fronts
+reference/H04-L4-09.json,H04-L4-09,reference,4,4,9,6,2,0,method comparison; Pareto fronts
+reference/H04-L1-10.json,H04-L1-10,reference,4,1,10,6,2,0,method comparison; Pareto fronts
+reference/H04-L2-10.json,H04-L2-10,reference,4,2,10,6,2,0,method comparison; Pareto fronts
+reference/H04-L3-10.json,H04-L3-10,reference,4,3,10,6,2,0,method comparison; Pareto fronts
+reference/H04-L4-10.json,H04-L4-10,reference,4,4,10,6,2,0,method comparison; Pareto fronts
+reference/H04-L1-11.json,H04-L1-11,reference,4,1,11,6,2,0,Pareto fronts
+reference/H04-L2-11.json,H04-L2-11,reference,4,2,11,6,2,0,Pareto fronts
+reference/H04-L3-11.json,H04-L3-11,reference,4,3,11,6,2,0,Pareto fronts
+reference/H04-L4-11.json,H04-L4-11,reference,4,4,11,6,2,0,Pareto fronts
+reference/H04-L1-12.json,H04-L1-12,reference,4,1,12,6,2,0,Pareto fronts
+reference/H04-L2-12.json,H04-L2-12,reference,4,2,12,6,2,0,Pareto fronts
+reference/H04-L3-12.json,H04-L3-12,reference,4,3,12,6,2,0,Pareto fronts
+reference/H04-L4-12.json,H04-L4-12,reference,4,4,12,6,2,0,Pareto fronts
+reference/H04-L1-13.json,H04-L1-13,reference,4,1,13,6,2,0,Pareto fronts
+reference/H04-L2-13.json,H04-L2-13,reference,4,2,13,6,2,0,Pareto fronts
+reference/H04-L3-13.json,H04-L3-13,reference,4,3,13,6,2,0,Pareto fronts
+reference/H04-L4-13.json,H04-L4-13,reference,4,4,13,6,2,0,Pareto fronts
+reference/H04-L1-14.json,H04-L1-14,reference,4,1,14,6,2,0,Pareto fronts
+reference/H04-L2-14.json,H04-L2-14,reference,4,2,14,6,2,0,Pareto fronts
+reference/H04-L3-14.json,H04-L3-14,reference,4,3,14,6,2,0,Pareto fronts
+reference/H04-L4-14.json,H04-L4-14,reference,4,4,14,6,2,0,Pareto fronts
+reference/H04-L1-15.json,H04-L1-15,reference,4,1,15,6,2,0,Pareto fronts
+reference/H04-L2-15.json,H04-L2-15,reference,4,2,15,6,2,0,Pareto fronts
+reference/H04-L3-15.json,H04-L3-15,reference,4,3,15,6,2,0,Pareto fronts
+reference/H04-L4-15.json,H04-L4-15,reference,4,4,15,6,2,0,Pareto fronts
+reference/H04-L1-16.json,H04-L1-16,reference,4,1,16,6,2,0,Pareto fronts
+reference/H04-L2-16.json,H04-L2-16,reference,4,2,16,6,2,0,Pareto fronts
+reference/H04-L3-16.json,H04-L3-16,reference,4,3,16,6,2,0,Pareto fronts
+reference/H04-L4-16.json,H04-L4-16,reference,4,4,16,6,2,0,Pareto fronts
+reference/H04-L1-17.json,H04-L1-17,reference,4,1,17,6,2,0,Pareto fronts
+reference/H04-L2-17.json,H04-L2-17,reference,4,2,17,6,2,0,Pareto fronts
+reference/H04-L3-17.json,H04-L3-17,reference,4,3,17,6,2,0,Pareto fronts
+reference/H04-L4-17.json,H04-L4-17,reference,4,4,17,6,2,0,Pareto fronts
+reference/H04-L1-18.json,H04-L1-18,reference,4,1,18,6,2,0,Pareto fronts
+reference/H04-L2-18.json,H04-L2-18,reference,4,2,18,6,2,0,Pareto fronts
+reference/H04-L3-18.json,H04-L3-18,reference,4,3,18,6,2,0,Pareto fronts
+reference/H04-L4-18.json,H04-L4-18,reference,4,4,18,6,2,0,Pareto fronts
+reference/H04-L1-19.json,H04-L1-19,reference,4,1,19,6,2,0,Pareto fronts
+reference/H04-L2-19.json,H04-L2-19,reference,4,2,19,6,2,0,Pareto fronts
+reference/H04-L3-19.json,H04-L3-19,reference,4,3,19,6,2,0,Pareto fronts
+reference/H04-L4-19.json,H04-L4-19,reference,4,4,19,6,2,0,Pareto fronts
+reference/H04-L1-20.json,H04-L1-20,reference,4,1,20,6,2,0,Pareto fronts
+reference/H04-L2-20.json,H04-L2-20,reference,4,2,20,6,2,0,Pareto fronts
+reference/H04-L3-20.json,H04-L3-20,reference,4,3,20,6,2,0,Pareto fronts
+reference/H04-L4-20.json,H04-L4-20,reference,4,4,20,6,2,0,Pareto fronts
+reference/H04-L1-21.json,H04-L1-21,reference,4,1,21,6,2,0,Pareto fronts
+reference/H04-L2-21.json,H04-L2-21,reference,4,2,21,6,2,0,Pareto fronts
+reference/H04-L3-21.json,H04-L3-21,reference,4,3,21,6,2,0,Pareto fronts
+reference/H04-L4-21.json,H04-L4-21,reference,4,4,21,6,2,0,Pareto fronts
+reference/H04-L1-22.json,H04-L1-22,reference,4,1,22,6,2,0,Pareto fronts
+reference/H04-L2-22.json,H04-L2-22,reference,4,2,22,6,2,0,Pareto fronts
+reference/H04-L3-22.json,H04-L3-22,reference,4,3,22,6,2,0,Pareto fronts
+reference/H04-L4-22.json,H04-L4-22,reference,4,4,22,6,2,0,Pareto fronts
+reference/H04-L1-23.json,H04-L1-23,reference,4,1,23,6,2,0,Pareto fronts
+reference/H04-L2-23.json,H04-L2-23,reference,4,2,23,6,2,0,Pareto fronts
+reference/H04-L3-23.json,H04-L3-23,reference,4,3,23,6,2,0,Pareto fronts
+reference/H04-L4-23.json,H04-L4-23,reference,4,4,23,6,2,0,Pareto fronts
+reference/H04-L1-24.json,H04-L1-24,reference,4,1,24,6,2,0,Pareto fronts
+reference/H04-L2-24.json,H04-L2-24,reference,4,2,24,6,2,0,Pareto fronts
+reference/H04-L3-24.json,H04-L3-24,reference,4,3,24,6,2,0,Pareto fronts
+reference/H04-L4-24.json,H04-L4-24,reference,4,4,24,6,2,0,Pareto fronts
+reference/H04-L1-25.json,H04-L1-25,reference,4,1,25,6,2,0,Pareto fronts
+reference/H04-L2-25.json,H04-L2-25,reference,4,2,25,6,2,0,Pareto fronts
+reference/H04-L3-25.json,H04-L3-25,reference,4,3,25,6,2,0,Pareto fronts
+reference/H04-L4-25.json,H04-L4-25,reference,4,4,25,6,2,0,Pareto fronts
+reference/H04-L1-26.json,H04-L1-26,reference,4,1,26,6,2,0,Pareto fronts
+reference/H04-L2-26.json,H04-L2-26,reference,4,2,26,6,2,0,Pareto fronts
+reference/H04-L3-26.json,H04-L3-26,reference,4,3,26,6,2,0,Pareto fronts
+reference/H04-L4-26.json,H04-L4-26,reference,4,4,26,6,2,0,Pareto fronts
+reference/H04-L1-27.json,H04-L1-27,reference,4,1,27,6,2,0,Pareto fronts
+reference/H04-L2-27.json,H04-L2-27,reference,4,2,27,6,2,0,Pareto fronts
+reference/H04-L3-27.json,H04-L3-27,reference,4,3,27,6,2,0,Pareto fronts
+reference/H04-L4-27.json,H04-L4-27,reference,4,4,27,6,2,0,Pareto fronts
+reference/H08-L1-01.json,H08-L1-01,reference,8,1,1,12,2,0,method comparison; operating configurations
+reference/H08-L2-01.json,H08-L2-01,reference,8,2,1,12,2,0,method comparison
+reference/H08-L3-01.json,H08-L3-01,reference,8,3,1,12,2,0,method comparison
+reference/H08-L4-01.json,H08-L4-01,reference,8,4,1,12,2,0,method comparison; operating configurations
+reference/H08-L1-02.json,H08-L1-02,reference,8,1,2,12,2,0,method comparison
+reference/H08-L2-02.json,H08-L2-02,reference,8,2,2,12,2,0,method comparison
+reference/H08-L3-02.json,H08-L3-02,reference,8,3,2,12,2,0,method comparison
+reference/H08-L4-02.json,H08-L4-02,reference,8,4,2,12,2,0,method comparison
+reference/H08-L1-03.json,H08-L1-03,reference,8,1,3,12,2,0,method comparison
+reference/H08-L2-03.json,H08-L2-03,reference,8,2,3,12,2,0,method comparison
+reference/H08-L3-03.json,H08-L3-03,reference,8,3,3,12,2,0,method comparison
+reference/H08-L4-03.json,H08-L4-03,reference,8,4,3,12,2,0,method comparison
+reference/H08-L1-04.json,H08-L1-04,reference,8,1,4,12,2,0,method comparison
+reference/H08-L2-04.json,H08-L2-04,reference,8,2,4,12,2,0,method comparison
+reference/H08-L3-04.json,H08-L3-04,reference,8,3,4,12,2,0,method comparison
+reference/H08-L4-04.json,H08-L4-04,reference,8,4,4,12,2,0,method comparison
+reference/H08-L1-05.json,H08-L1-05,reference,8,1,5,12,2,0,method comparison
+reference/H08-L2-05.json,H08-L2-05,reference,8,2,5,12,2,0,method comparison
+reference/H08-L3-05.json,H08-L3-05,reference,8,3,5,12,2,0,method comparison
+reference/H08-L4-05.json,H08-L4-05,reference,8,4,5,12,2,0,method comparison
+reference/H08-L1-06.json,H08-L1-06,reference,8,1,6,12,2,0,method comparison
+reference/H08-L2-06.json,H08-L2-06,reference,8,2,6,12,2,0,method comparison
+reference/H08-L3-06.json,H08-L3-06,reference,8,3,6,12,2,0,method comparison
+reference/H08-L4-06.json,H08-L4-06,reference,8,4,6,12,2,0,method comparison
+reference/H08-L1-07.json,H08-L1-07,reference,8,1,7,12,2,0,method comparison
+reference/H08-L2-07.json,H08-L2-07,reference,8,2,7,12,2,0,method comparison
+reference/H08-L3-07.json,H08-L3-07,reference,8,3,7,12,2,0,method comparison
+reference/H08-L4-07.json,H08-L4-07,reference,8,4,7,12,2,0,method comparison
+reference/H08-L1-08.json,H08-L1-08,reference,8,1,8,12,2,0,method comparison
+reference/H08-L2-08.json,H08-L2-08,reference,8,2,8,12,2,0,method comparison
+reference/H08-L3-08.json,H08-L3-08,reference,8,3,8,12,2,0,method comparison
+reference/H08-L4-08.json,H08-L4-08,reference,8,4,8,12,2,0,method comparison
+reference/H08-L1-09.json,H08-L1-09,reference,8,1,9,12,2,0,method comparison
+reference/H08-L2-09.json,H08-L2-09,reference,8,2,9,12,2,0,method comparison
+reference/H08-L3-09.json,H08-L3-09,reference,8,3,9,12,2,0,method comparison
+reference/H08-L4-09.json,H08-L4-09,reference,8,4,9,12,2,0,method comparison
+reference/H08-L1-10.json,H08-L1-10,reference,8,1,10,12,2,0,method comparison
+reference/H08-L2-10.json,H08-L2-10,reference,8,2,10,12,2,0,method comparison
+reference/H08-L3-10.json,H08-L3-10,reference,8,3,10,12,2,0,method comparison
+reference/H08-L4-10.json,H08-L4-10,reference,8,4,10,12,2,0,method comparison
+reference/H12-L1-01.json,H12-L1-01,reference,12,1,1,18,2,0,method comparison
+reference/H12-L2-01.json,H12-L2-01,reference,12,2,1,18,2,0,method comparison
+reference/H12-L3-01.json,H12-L3-01,reference,12,3,1,18,2,0,method comparison
+reference/H12-L4-01.json,H12-L4-01,reference,12,4,1,18,2,0,method comparison
+reference/H12-L1-02.json,H12-L1-02,reference,12,1,2,18,2,0,method comparison
+reference/H12-L2-02.json,H12-L2-02,reference,12,2,2,18,2,0,method comparison
+reference/H12-L3-02.json,H12-L3-02,reference,12,3,2,18,2,0,method comparison
+reference/H12-L4-02.json,H12-L4-02,reference,12,4,2,18,2,0,method comparison
+reference/H12-L1-03.json,H12-L1-03,reference,12,1,3,18,2,0,method comparison
+reference/H12-L2-03.json,H12-L2-03,reference,12,2,3,18,2,0,method comparison
+reference/H12-L3-03.json,H12-L3-03,reference,12,3,3,18,2,0,method comparison
+reference/H12-L4-03.json,H12-L4-03,reference,12,4,3,18,2,0,method comparison
+reference/H12-L1-04.json,H12-L1-04,reference,12,1,4,18,2,0,method comparison
+reference/H12-L2-04.json,H12-L2-04,reference,12,2,4,18,2,0,method comparison
+reference/H12-L3-04.json,H12-L3-04,reference,12,3,4,18,2,0,method comparison
+reference/H12-L4-04.json,H12-L4-04,reference,12,4,4,18,2,0,method comparison
+reference/H12-L1-05.json,H12-L1-05,reference,12,1,5,18,2,0,method comparison
+reference/H12-L2-05.json,H12-L2-05,reference,12,2,5,18,2,0,method comparison
+reference/H12-L3-05.json,H12-L3-05,reference,12,3,5,18,2,0,method comparison
+reference/H12-L4-05.json,H12-L4-05,reference,12,4,5,18,2,0,method comparison
+reference/H12-L1-06.json,H12-L1-06,reference,12,1,6,18,2,0,method comparison
+reference/H12-L2-06.json,H12-L2-06,reference,12,2,6,18,2,0,method comparison
+reference/H12-L3-06.json,H12-L3-06,reference,12,3,6,18,2,0,method comparison
+reference/H12-L4-06.json,H12-L4-06,reference,12,4,6,18,2,0,method comparison
+reference/H12-L1-07.json,H12-L1-07,reference,12,1,7,18,2,0,method comparison
+reference/H12-L2-07.json,H12-L2-07,reference,12,2,7,18,2,0,method comparison
+reference/H12-L3-07.json,H12-L3-07,reference,12,3,7,18,2,0,method comparison
+reference/H12-L4-07.json,H12-L4-07,reference,12,4,7,18,2,0,method comparison
+reference/H12-L1-08.json,H12-L1-08,reference,12,1,8,18,2,0,method comparison
+reference/H12-L2-08.json,H12-L2-08,reference,12,2,8,18,2,0,method comparison
+reference/H12-L3-08.json,H12-L3-08,reference,12,3,8,18,2,0,method comparison
+reference/H12-L4-08.json,H12-L4-08,reference,12,4,8,18,2,0,method comparison
+reference/H12-L1-09.json,H12-L1-09,reference,12,1,9,18,2,0,method comparison
+reference/H12-L2-09.json,H12-L2-09,reference,12,2,9,18,2,0,method comparison
+reference/H12-L3-09.json,H12-L3-09,reference,12,3,9,18,2,0,method comparison
+reference/H12-L4-09.json,H12-L4-09,reference,12,4,9,18,2,0,method comparison
+reference/H12-L1-10.json,H12-L1-10,reference,12,1,10,18,2,0,method comparison
+reference/H12-L2-10.json,H12-L2-10,reference,12,2,10,18,2,0,method comparison
+reference/H12-L3-10.json,H12-L3-10,reference,12,3,10,18,2,0,method comparison
+reference/H12-L4-10.json,H12-L4-10,reference,12,4,10,18,2,0,method comparison
+reference/H16-L1-01.json,H16-L1-01,reference,16,1,1,24,2,0,method comparison
+reference/H16-L2-01.json,H16-L2-01,reference,16,2,1,24,2,0,method comparison
+reference/H16-L3-01.json,H16-L3-01,reference,16,3,1,24,2,0,method comparison
+reference/H16-L4-01.json,H16-L4-01,reference,16,4,1,24,2,0,method comparison
+reference/H16-L1-02.json,H16-L1-02,reference,16,1,2,24,2,0,method comparison
+reference/H16-L2-02.json,H16-L2-02,reference,16,2,2,24,2,0,method comparison
+reference/H16-L3-02.json,H16-L3-02,reference,16,3,2,24,2,0,method comparison
+reference/H16-L4-02.json,H16-L4-02,reference,16,4,2,24,2,0,method comparison
+reference/H16-L1-03.json,H16-L1-03,reference,16,1,3,24,2,0,method comparison
+reference/H16-L2-03.json,H16-L2-03,reference,16,2,3,24,2,0,method comparison
+reference/H16-L3-03.json,H16-L3-03,reference,16,3,3,24,2,0,method comparison
+reference/H16-L4-03.json,H16-L4-03,reference,16,4,3,24,2,0,method comparison
+reference/H16-L1-04.json,H16-L1-04,reference,16,1,4,24,2,0,method comparison
+reference/H16-L2-04.json,H16-L2-04,reference,16,2,4,24,2,0,method comparison
+reference/H16-L3-04.json,H16-L3-04,reference,16,3,4,24,2,0,method comparison
+reference/H16-L4-04.json,H16-L4-04,reference,16,4,4,24,2,0,method comparison
+reference/H16-L1-05.json,H16-L1-05,reference,16,1,5,24,2,0,method comparison
+reference/H16-L2-05.json,H16-L2-05,reference,16,2,5,24,2,0,method comparison
+reference/H16-L3-05.json,H16-L3-05,reference,16,3,5,24,2,0,method comparison
+reference/H16-L4-05.json,H16-L4-05,reference,16,4,5,24,2,0,method comparison
+reference/H16-L1-06.json,H16-L1-06,reference,16,1,6,24,2,0,method comparison
+reference/H16-L2-06.json,H16-L2-06,reference,16,2,6,24,2,0,method comparison
+reference/H16-L3-06.json,H16-L3-06,reference,16,3,6,24,2,0,method comparison
+reference/H16-L4-06.json,H16-L4-06,reference,16,4,6,24,2,0,method comparison
+reference/H16-L1-07.json,H16-L1-07,reference,16,1,7,24,2,0,method comparison
+reference/H16-L2-07.json,H16-L2-07,reference,16,2,7,24,2,0,method comparison
+reference/H16-L3-07.json,H16-L3-07,reference,16,3,7,24,2,0,method comparison
+reference/H16-L4-07.json,H16-L4-07,reference,16,4,7,24,2,0,method comparison
+reference/H16-L1-08.json,H16-L1-08,reference,16,1,8,24,2,0,method comparison
+reference/H16-L2-08.json,H16-L2-08,reference,16,2,8,24,2,0,method comparison
+reference/H16-L3-08.json,H16-L3-08,reference,16,3,8,24,2,0,method comparison
+reference/H16-L4-08.json,H16-L4-08,reference,16,4,8,24,2,0,method comparison
+reference/H16-L1-09.json,H16-L1-09,reference,16,1,9,24,2,0,method comparison
+reference/H16-L2-09.json,H16-L2-09,reference,16,2,9,24,2,0,method comparison
+reference/H16-L3-09.json,H16-L3-09,reference,16,3,9,24,2,0,method comparison
+reference/H16-L4-09.json,H16-L4-09,reference,16,4,9,24,2,0,method comparison
+reference/H16-L1-10.json,H16-L1-10,reference,16,1,10,24,2,0,method comparison
+reference/H16-L2-10.json,H16-L2-10,reference,16,2,10,24,2,0,method comparison
+reference/H16-L3-10.json,H16-L3-10,reference,16,3,10,24,2,0,method comparison
+reference/H16-L4-10.json,H16-L4-10,reference,16,4,10,24,2,0,method comparison
+reference/H20-L1-01.json,H20-L1-01,reference,20,1,1,30,2,0,method comparison
+reference/H20-L2-01.json,H20-L2-01,reference,20,2,1,30,2,0,method comparison
+reference/H20-L3-01.json,H20-L3-01,reference,20,3,1,30,2,0,method comparison
+reference/H20-L4-01.json,H20-L4-01,reference,20,4,1,30,2,0,method comparison
+reference/H20-L1-02.json,H20-L1-02,reference,20,1,2,30,2,0,method comparison
+reference/H20-L2-02.json,H20-L2-02,reference,20,2,2,30,2,0,method comparison
+reference/H20-L3-02.json,H20-L3-02,reference,20,3,2,30,2,0,method comparison
+reference/H20-L4-02.json,H20-L4-02,reference,20,4,2,30,2,0,method comparison
+reference/H20-L1-03.json,H20-L1-03,reference,20,1,3,30,2,0,method comparison
+reference/H20-L2-03.json,H20-L2-03,reference,20,2,3,30,2,0,method comparison
+reference/H20-L3-03.json,H20-L3-03,reference,20,3,3,30,2,0,method comparison
+reference/H20-L4-03.json,H20-L4-03,reference,20,4,3,30,2,0,method comparison
+reference/H20-L1-04.json,H20-L1-04,reference,20,1,4,30,2,0,method comparison
+reference/H20-L2-04.json,H20-L2-04,reference,20,2,4,30,2,0,method comparison
+reference/H20-L3-04.json,H20-L3-04,reference,20,3,4,30,2,0,method comparison
+reference/H20-L4-04.json,H20-L4-04,reference,20,4,4,30,2,0,method comparison
+reference/H20-L1-05.json,H20-L1-05,reference,20,1,5,30,2,0,method comparison
+reference/H20-L2-05.json,H20-L2-05,reference,20,2,5,30,2,0,method comparison
+reference/H20-L3-05.json,H20-L3-05,reference,20,3,5,30,2,0,method comparison
+reference/H20-L4-05.json,H20-L4-05,reference,20,4,5,30,2,0,method comparison
+reference/H20-L1-06.json,H20-L1-06,reference,20,1,6,30,2,0,method comparison
+reference/H20-L2-06.json,H20-L2-06,reference,20,2,6,30,2,0,method comparison
+reference/H20-L3-06.json,H20-L3-06,reference,20,3,6,30,2,0,method comparison
+reference/H20-L4-06.json,H20-L4-06,reference,20,4,6,30,2,0,method comparison
+reference/H20-L1-07.json,H20-L1-07,reference,20,1,7,30,2,0,method comparison
+reference/H20-L2-07.json,H20-L2-07,reference,20,2,7,30,2,0,method comparison
+reference/H20-L3-07.json,H20-L3-07,reference,20,3,7,30,2,0,method comparison
+reference/H20-L4-07.json,H20-L4-07,reference,20,4,7,30,2,0,method comparison
+reference/H20-L1-08.json,H20-L1-08,reference,20,1,8,30,2,0,method comparison
+reference/H20-L2-08.json,H20-L2-08,reference,20,2,8,30,2,0,method comparison
+reference/H20-L3-08.json,H20-L3-08,reference,20,3,8,30,2,0,method comparison
+reference/H20-L4-08.json,H20-L4-08,reference,20,4,8,30,2,0,method comparison
+reference/H20-L1-09.json,H20-L1-09,reference,20,1,9,30,2,0,method comparison
+reference/H20-L2-09.json,H20-L2-09,reference,20,2,9,30,2,0,method comparison
+reference/H20-L3-09.json,H20-L3-09,reference,20,3,9,30,2,0,method comparison
+reference/H20-L4-09.json,H20-L4-09,reference,20,4,9,30,2,0,method comparison
+reference/H20-L1-10.json,H20-L1-10,reference,20,1,10,30,2,0,method comparison
+reference/H20-L2-10.json,H20-L2-10,reference,20,2,10,30,2,0,method comparison
+reference/H20-L3-10.json,H20-L3-10,reference,20,3,10,30,2,0,method comparison
+reference/H20-L4-10.json,H20-L4-10,reference,20,4,10,30,2,0,method comparison
+expanded_qualifications/H04-L1-01.json,H04-L1-01,expanded_qualifications,4,1,1,6,2,0,Pareto fronts; operating configurations
+expanded_qualifications/H04-L4-01.json,H04-L4-01,expanded_qualifications,4,4,1,6,2,0,Pareto fronts; operating configurations
+expanded_qualifications/H04-L1-02.json,H04-L1-02,expanded_qualifications,4,1,2,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-02.json,H04-L4-02,expanded_qualifications,4,4,2,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-03.json,H04-L1-03,expanded_qualifications,4,1,3,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-03.json,H04-L4-03,expanded_qualifications,4,4,3,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-04.json,H04-L1-04,expanded_qualifications,4,1,4,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-04.json,H04-L4-04,expanded_qualifications,4,4,4,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-05.json,H04-L1-05,expanded_qualifications,4,1,5,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-05.json,H04-L4-05,expanded_qualifications,4,4,5,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-06.json,H04-L1-06,expanded_qualifications,4,1,6,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-06.json,H04-L4-06,expanded_qualifications,4,4,6,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-07.json,H04-L1-07,expanded_qualifications,4,1,7,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-07.json,H04-L4-07,expanded_qualifications,4,4,7,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-08.json,H04-L1-08,expanded_qualifications,4,1,8,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-08.json,H04-L4-08,expanded_qualifications,4,4,8,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-09.json,H04-L1-09,expanded_qualifications,4,1,9,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-09.json,H04-L4-09,expanded_qualifications,4,4,9,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-10.json,H04-L1-10,expanded_qualifications,4,1,10,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-10.json,H04-L4-10,expanded_qualifications,4,4,10,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-11.json,H04-L1-11,expanded_qualifications,4,1,11,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-11.json,H04-L4-11,expanded_qualifications,4,4,11,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-12.json,H04-L1-12,expanded_qualifications,4,1,12,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-12.json,H04-L4-12,expanded_qualifications,4,4,12,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-13.json,H04-L1-13,expanded_qualifications,4,1,13,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-13.json,H04-L4-13,expanded_qualifications,4,4,13,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-14.json,H04-L1-14,expanded_qualifications,4,1,14,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-14.json,H04-L4-14,expanded_qualifications,4,4,14,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-15.json,H04-L1-15,expanded_qualifications,4,1,15,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-15.json,H04-L4-15,expanded_qualifications,4,4,15,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-16.json,H04-L1-16,expanded_qualifications,4,1,16,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-16.json,H04-L4-16,expanded_qualifications,4,4,16,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-17.json,H04-L1-17,expanded_qualifications,4,1,17,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-17.json,H04-L4-17,expanded_qualifications,4,4,17,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-18.json,H04-L1-18,expanded_qualifications,4,1,18,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-18.json,H04-L4-18,expanded_qualifications,4,4,18,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-19.json,H04-L1-19,expanded_qualifications,4,1,19,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-19.json,H04-L4-19,expanded_qualifications,4,4,19,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-20.json,H04-L1-20,expanded_qualifications,4,1,20,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-20.json,H04-L4-20,expanded_qualifications,4,4,20,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-21.json,H04-L1-21,expanded_qualifications,4,1,21,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-21.json,H04-L4-21,expanded_qualifications,4,4,21,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-22.json,H04-L1-22,expanded_qualifications,4,1,22,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-22.json,H04-L4-22,expanded_qualifications,4,4,22,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-23.json,H04-L1-23,expanded_qualifications,4,1,23,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-23.json,H04-L4-23,expanded_qualifications,4,4,23,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-24.json,H04-L1-24,expanded_qualifications,4,1,24,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-24.json,H04-L4-24,expanded_qualifications,4,4,24,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-25.json,H04-L1-25,expanded_qualifications,4,1,25,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-25.json,H04-L4-25,expanded_qualifications,4,4,25,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-26.json,H04-L1-26,expanded_qualifications,4,1,26,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-26.json,H04-L4-26,expanded_qualifications,4,4,26,6,2,0,Pareto fronts
+expanded_qualifications/H04-L1-27.json,H04-L1-27,expanded_qualifications,4,1,27,6,2,0,Pareto fronts
+expanded_qualifications/H04-L4-27.json,H04-L4-27,expanded_qualifications,4,4,27,6,2,0,Pareto fronts
+expanded_qualifications/H08-L1-01.json,H08-L1-01,expanded_qualifications,8,1,1,12,2,0,operating configurations
+expanded_qualifications/H08-L4-01.json,H08-L4-01,expanded_qualifications,8,4,1,12,2,0,operating configurations
+longer_cleaning/H04-L1-03.json,H04-L1-03,longer_cleaning,4,1,3,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-03.json,H04-L4-03,longer_cleaning,4,4,3,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-04.json,H04-L1-04,longer_cleaning,4,1,4,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-04.json,H04-L4-04,longer_cleaning,4,4,4,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-05.json,H04-L1-05,longer_cleaning,4,1,5,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-05.json,H04-L4-05,longer_cleaning,4,4,5,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-06.json,H04-L1-06,longer_cleaning,4,1,6,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-06.json,H04-L4-06,longer_cleaning,4,4,6,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-07.json,H04-L1-07,longer_cleaning,4,1,7,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-07.json,H04-L4-07,longer_cleaning,4,4,7,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-08.json,H04-L1-08,longer_cleaning,4,1,8,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-08.json,H04-L4-08,longer_cleaning,4,4,8,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-09.json,H04-L1-09,longer_cleaning,4,1,9,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-09.json,H04-L4-09,longer_cleaning,4,4,9,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-10.json,H04-L1-10,longer_cleaning,4,1,10,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-10.json,H04-L4-10,longer_cleaning,4,4,10,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-11.json,H04-L1-11,longer_cleaning,4,1,11,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-11.json,H04-L4-11,longer_cleaning,4,4,11,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-12.json,H04-L1-12,longer_cleaning,4,1,12,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-12.json,H04-L4-12,longer_cleaning,4,4,12,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-13.json,H04-L1-13,longer_cleaning,4,1,13,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-13.json,H04-L4-13,longer_cleaning,4,4,13,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-14.json,H04-L1-14,longer_cleaning,4,1,14,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-14.json,H04-L4-14,longer_cleaning,4,4,14,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-15.json,H04-L1-15,longer_cleaning,4,1,15,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-15.json,H04-L4-15,longer_cleaning,4,4,15,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-16.json,H04-L1-16,longer_cleaning,4,1,16,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-16.json,H04-L4-16,longer_cleaning,4,4,16,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-17.json,H04-L1-17,longer_cleaning,4,1,17,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-17.json,H04-L4-17,longer_cleaning,4,4,17,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-18.json,H04-L1-18,longer_cleaning,4,1,18,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-18.json,H04-L4-18,longer_cleaning,4,4,18,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-19.json,H04-L1-19,longer_cleaning,4,1,19,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-19.json,H04-L4-19,longer_cleaning,4,4,19,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-20.json,H04-L1-20,longer_cleaning,4,1,20,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-20.json,H04-L4-20,longer_cleaning,4,4,20,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-21.json,H04-L1-21,longer_cleaning,4,1,21,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-21.json,H04-L4-21,longer_cleaning,4,4,21,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-22.json,H04-L1-22,longer_cleaning,4,1,22,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-22.json,H04-L4-22,longer_cleaning,4,4,22,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-23.json,H04-L1-23,longer_cleaning,4,1,23,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-23.json,H04-L4-23,longer_cleaning,4,4,23,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-24.json,H04-L1-24,longer_cleaning,4,1,24,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-24.json,H04-L4-24,longer_cleaning,4,4,24,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-25.json,H04-L1-25,longer_cleaning,4,1,25,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-25.json,H04-L4-25,longer_cleaning,4,4,25,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-26.json,H04-L1-26,longer_cleaning,4,1,26,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-26.json,H04-L4-26,longer_cleaning,4,4,26,6,2,0,Pareto fronts
+longer_cleaning/H04-L1-27.json,H04-L1-27,longer_cleaning,4,1,27,6,2,0,Pareto fronts
+longer_cleaning/H04-L4-27.json,H04-L4-27,longer_cleaning,4,4,27,6,2,0,Pareto fronts
+worse_condition/H04-L1-01.json,H04-L1-01,worse_condition,4,1,1,6,2,0,operating configurations
+worse_condition/H04-L4-01.json,H04-L4-01,worse_condition,4,4,1,6,2,0,operating configurations
+worse_condition/H08-L1-01.json,H08-L1-01,worse_condition,8,1,1,12,2,0,operating configurations
+worse_condition/H08-L4-01.json,H08-L4-01,worse_condition,8,4,1,12,2,0,operating configurations
+worse_condition_expanded/H04-L1-01.json,H04-L1-01,worse_condition_expanded,4,1,1,6,2,0,operating configurations
+worse_condition_expanded/H04-L4-01.json,H04-L4-01,worse_condition_expanded,4,4,1,6,2,0,operating configurations
+worse_condition_expanded/H08-L1-01.json,H08-L1-01,worse_condition_expanded,8,1,1,12,2,0,operating configurations
+worse_condition_expanded/H08-L4-01.json,H08-L4-01,worse_condition_expanded,8,4,1,12,2,0,operating configurations
+reallocated_hours/H04-L1-01.json,H04-L1-01,reallocated_hours,4,1,1,6,2,0,operating configurations
+reallocated_hours/H04-L4-01.json,H04-L4-01,reallocated_hours,4,4,1,6,2,0,operating configurations
+reallocated_hours/H08-L1-01.json,H08-L1-01,reallocated_hours,8,1,1,12,2,0,operating configurations
+reallocated_hours/H08-L4-01.json,H08-L4-01,reallocated_hours,8,4,1,12,2,0,operating configurations
+one_vehicle/H04-L1-01.json,H04-L1-01,one_vehicle,4,1,1,6,1,0,operating configurations
+one_vehicle/H04-L4-01.json,H04-L4-01,one_vehicle,4,4,1,6,1,0,operating configurations
+one_vehicle/H08-L1-01.json,H08-L1-01,one_vehicle,8,1,1,12,1,0,operating configurations
+one_vehicle/H08-L4-01.json,H08-L4-01,one_vehicle,8,4,1,12,1,0,operating configurations
+halved_travel/H04-L1-01.json,H04-L1-01,halved_travel,4,1,1,6,2,0,operating configurations
+halved_travel/H04-L4-01.json,H04-L4-01,halved_travel,4,4,1,6,2,0,operating configurations
+halved_travel/H08-L1-01.json,H08-L1-01,halved_travel,8,1,1,12,2,0,operating configurations
+halved_travel/H08-L4-01.json,H08-L4-01,halved_travel,8,4,1,12,2,0,operating configurations
+delayed_new_components/H04-L1-01_rho260.json,H04-L1-01,delayed_new_components,4,1,1,6,2,260,delayed new components
+delayed_new_components/H04-L1-01_rho530.json,H04-L1-01,delayed_new_components,4,1,1,6,2,530,delayed new components
+delayed_new_components/H04-L1-01_rho800.json,H04-L1-01,delayed_new_components,4,1,1,6,2,800,delayed new components
+delayed_new_components/H04-L2-01_rho220.json,H04-L2-01,delayed_new_components,4,2,1,6,2,220,delayed new components
+delayed_new_components/H04-L2-01_rho430.json,H04-L2-01,delayed_new_components,4,2,1,6,2,430,delayed new components
+delayed_new_components/H04-L2-01_rho640.json,H04-L2-01,delayed_new_components,4,2,1,6,2,640,delayed new components
+delayed_new_components/H04-L3-01_rho220.json,H04-L3-01,delayed_new_components,4,3,1,6,2,220,delayed new components
+delayed_new_components/H04-L3-01_rho450.json,H04-L3-01,delayed_new_components,4,3,1,6,2,450,delayed new components
+delayed_new_components/H04-L3-01_rho680.json,H04-L3-01,delayed_new_components,4,3,1,6,2,680,delayed new components
+delayed_new_components/H04-L4-01_rho240.json,H04-L4-01,delayed_new_components,4,4,1,6,2,240,delayed new components
+delayed_new_components/H04-L4-01_rho490.json,H04-L4-01,delayed_new_components,4,4,1,6,2,490,delayed new components
+delayed_new_components/H04-L4-01_rho740.json,H04-L4-01,delayed_new_components,4,4,1,6,2,740,delayed new components
+delayed_new_components/H04-L1-02_rho320.json,H04-L1-02,delayed_new_components,4,1,2,6,2,320,delayed new components
+delayed_new_components/H04-L1-02_rho630.json,H04-L1-02,delayed_new_components,4,1,2,6,2,630,delayed new components
+delayed_new_components/H04-L1-02_rho940.json,H04-L1-02,delayed_new_components,4,1,2,6,2,940,delayed new components
+delayed_new_components/H04-L2-02_rho260.json,H04-L2-02,delayed_new_components,4,2,2,6,2,260,delayed new components
+delayed_new_components/H04-L2-02_rho530.json,H04-L2-02,delayed_new_components,4,2,2,6,2,530,delayed new components
+delayed_new_components/H04-L2-02_rho800.json,H04-L2-02,delayed_new_components,4,2,2,6,2,800,delayed new components
+delayed_new_components/H04-L3-02_rho280.json,H04-L3-02,delayed_new_components,4,3,2,6,2,280,delayed new components
+delayed_new_components/H04-L3-02_rho550.json,H04-L3-02,delayed_new_components,4,3,2,6,2,550,delayed new components
+delayed_new_components/H04-L3-02_rho820.json,H04-L3-02,delayed_new_components,4,3,2,6,2,820,delayed new components
+delayed_new_components/H04-L4-02_rho300.json,H04-L4-02,delayed_new_components,4,4,2,6,2,300,delayed new components
+delayed_new_components/H04-L4-02_rho590.json,H04-L4-02,delayed_new_components,4,4,2,6,2,590,delayed new components
+delayed_new_components/H04-L4-02_rho880.json,H04-L4-02,delayed_new_components,4,4,2,6,2,880,delayed new components
